@@ -4,8 +4,6 @@
 
 A simple **Python command-line tool** to record daily expenses, view them in a clean aligned table, and check spending totals by category. Data persists in a CSV file — no database, no dependencies, just Python's standard library.
 
-Part of my daily mini-project streak (Day 4) — small, finished, working projects, shipped the same day.
-
 ## ✨ Features
 
 - **Add expenses** — amount, category, and a short note, stamped with today's date automatically
